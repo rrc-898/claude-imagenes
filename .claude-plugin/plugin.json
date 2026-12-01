@@ -1,0 +1,8 @@
+{
+  "name": "imagenes",
+  "version": "0.1.0",
+  "description": "Herramienta para que Claude muestre imágenes locales dentro de la conversación (kitty/Ghostty).",
+  "author": { "name": "rrc-898" },
+  "repository": "https://github.com/rrc-898/claude-imagenes",
+  "license": "MIT"
+}

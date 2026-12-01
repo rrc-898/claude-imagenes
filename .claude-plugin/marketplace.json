@@ -1,0 +1,13 @@
+{
+  "name": "claude-imagenes",
+  "description": "Mod de Claude Code para mostrar imágenes locales dentro de la conversación.",
+  "owner": {
+    "name": "rrc-898"
+  },
+  "plugins": [
+    {
+      "name": "imagenes",
+      "source": "./"
+    }
+  ]
+}
